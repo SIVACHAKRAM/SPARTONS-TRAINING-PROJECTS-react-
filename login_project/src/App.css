@@ -1,0 +1,162 @@
+/* 
+.MainDiv{
+  background-color: lightblue;
+  display:flexbox;
+  justify-content: center;
+  align-content: center;
+}
+h2{
+  display: flex;
+  justify-content: center;
+}
+.border{
+  border-radius: 0px 0px 0px 5px; 
+  background-color: rgb(138, 200, 221); 
+}
+.buttons
+{
+  display: flex;
+  justify-content: center;
+  gap:10px
+}
+h4{
+  display: flex;
+  justify-content: center;
+}
+.formClass
+{
+  display: flex;
+  justify-content: center;
+}
+.buttonSubmit{
+  display: flex;
+  justify-content: center;
+}
+.submitbuttonclass{
+  color: white;
+  background-color: black;
+} */
+
+/* Background */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: lightblue;
+  font-family: Arial, sans-serif;
+}
+
+/* Main container */
+.MainDiv {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  padding-top: 30px;
+}
+
+/* CRM Heading */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Welcome Page Styling */
+.MainDiv h1 {
+  color: rgb(46, 46, 46);
+  margin-bottom: 10px;
+}
+
+.MainDiv p {
+  font-size: 18px;
+  color: rgb(70, 70, 70);
+}
+
+/* Outer box */
+.border {
+  width: 400px;
+  padding: 25px;
+  border-radius: 8px;
+  background-color: rgb(138, 200, 221);
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+/* Sign-in / Sign-up buttons container */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.signinButton,
+.signupButton {
+  padding: 10px 15px;
+  border-radius: 5px;
+  background-color: rgb(51, 51, 51);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.signinButton:hover,
+.signupButton:hover {
+  background-color: rgb(0, 0, 0);
+}
+
+/* Subheading */
+h4 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Centering form */
+.formClass {
+  display: flex;
+  justify-content: center;
+}
+
+/* Form styling */
+form {
+  width: 100%;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"] {
+  width: 45%;
+  padding: 3px;
+  border-radius: 4px;
+  border: 1px solid gray;
+  margin-top: 5px;
+}
+
+label {
+  font-weight: bold;
+}
+
+/* Submit button */
+.buttonSubmit {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.submitbuttonclass {
+  background-color: black;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+
+.submitbuttonclass:hover {
+  background-color: rgb(43, 43, 43);
+}
+
+/* Checkbox label */
+input[type="checkbox"] {
+  margin-top: 10px;
+}

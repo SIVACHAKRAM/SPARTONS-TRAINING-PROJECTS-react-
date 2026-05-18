@@ -1,0 +1,32 @@
+.NavBarClass{
+  position:sticky;
+  top:0;
+  display: flex;
+  justify-content:space-between;
+  background-color: brown;
+  color: white;
+  
+  
+}
+.HeadingButtons{
+  display: flex;
+  gap: 10px;
+  width: auto;
+  height: auto;
+  align-items: center;
+  padding: 0px 10px;
+}
+
+.navbar-btn {
+  padding: 10px;
+  font-size: large;
+  border: 1px solid black;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.navbar-btn:hover {
+  border: 1px solid blue;
+  color: blue;
+  background-color: darkgrey;
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Airpods",
+    "description": "Apple Airpods",
+    "price": 30000,
+    "quantity": 6,
+    "id": "100"
+  },
+  {
+    "name": "Poco",
+    "description": "Poco",
+    "price": 10000,
+    "quantity": 18,
+    "id": "102"
+  },
+  {
+    "name": "Vivo",
+    "description": "vivo new model",
+    "price": 10000,
+    "quantity": 20,
+    "id": "103"
+  },
+  {
+    "name": "Samsung",
+    "description": "Samsung 24 new varient model",
+    "price": 100000,
+    "quantity": 20,
+    "id": "104"
+  },
+  {
+    "name": "Nokia",
+    "description": "Nokia Touchscreen new varient model",
+    "price": 9000,
+    "quantity": 20,
+    "id": "105"
+  },
+  {
+    "name": "Boat Earphones",
+    "description": "EarPhones Bost Best Soud quality",
+    "price": 1000,
+    "quantity": 20,
+    "id": "106"
+  },
+  {
+    "name": "Earbuds",
+    "description": "EarBuds Bost Best Soud quality",
+    "price": 2000,
+    "quantity": 20,
+    "id": "107"
+  },
+  {
+    "name": "Noise Smart Watches",
+    "description": "Noise Smart Watches for mens",
+    "price": 2000,
+    "quantity": 20,
+    "id": "108"
+  },
+  {
+    "name": "LG AC",
+    "description": "5 star AC with super cooling ",
+    "price": 50000,
+    "quantity": 15,
+    "id": "109"
+  },
+  {
+    "name": "Washing Machine",
+    "description": "5 star Washing Machine",
+    "price": 35500,
+    "quantity": 12,
+    "id": "110"
+  },
+  {
+    "name": "HP Laptop",
+    "description": "Hp risen 5 laptop , best for coding ",
+    "price": 750000,
+    "quantity": 5,
+    "id": "111"
+  },
+  {
+    "name": "Dell Laptop",
+    "description": "Dell touchscreen  laptop , best for coding ",
+    "price": 750000,
+    "quantity": 5,
+    "id": "112"
+  },
+  {
+    "name": "Smart Fans",
+    "description": "Automatic Fans with remote Controller",
+    "price": 5000,
+    "quantity": 30,
+    "id": "113"
+  },
+  {
+    "name": "Smart Lights",
+    "description": "Automatic Lights with clapping Controller",
+    "price": 5000,
+    "quantity": 30,
+    "id": "114"
+  },
+  {
+    "name": "Mobile Cases",
+    "description": "All Mobile Cases Available",
+    "price": 200,
+    "quantity": 90,
+    "id": "115"
+  },
+  {
+    "name": "Tablet",
+    "description": "Lenovo Tablet",
+    "price": 50000,
+    "quantity": 10,
+    "id": "116"
+  },
+  {
+    "name": "Power Banks",
+    "description": "100000+ power Bank Zeptronics",
+    "price": 2000,
+    "quantity": 25,
+    "id": "101"
+  }
+]

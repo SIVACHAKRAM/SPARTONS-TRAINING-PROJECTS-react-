@@ -1,0 +1,17 @@
+.NavBarClass{
+  display: flex;
+  justify-content: center;
+  background-color: brown;
+  color: white;
+  width: 100vw;
+  gap: 350px;
+}
+.HeadingButtons{
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  width: 5px;
+  height: 60px;
+  padding-top: 40px;
+
+}

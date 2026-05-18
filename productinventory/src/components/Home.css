@@ -1,0 +1,25 @@
+h1{
+    display: flex;
+    justify-content: center;
+}
+.productsClass{
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(5, 1fr);
+    padding-top: 20px;
+    background-color: rgb(180, 220, 255);
+    gap:10px;
+}
+
+.list-container{
+    display: grid;
+    background-color: rgb(231, 241, 246);
+    border: 1px solid #186aed;
+    border-radius: 5px;
+    margin-left: 10px;
+    padding: 10px;
+}
+.buttonClass{
+    background-color:darkgrey;
+    color: darkblue;
+}

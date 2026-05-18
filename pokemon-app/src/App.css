@@ -1,0 +1,235 @@
+/* .headingClass{
+  display: flex;
+  justify-content: center;
+  background-color: black;
+  color: white;
+}
+.mainClass {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+  padding: 20px;
+}
+
+.Img1 {
+  background: lightblue;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid darkblue;
+} */
+/* ------------------------------------------------- */
+
+/* ============================
+   GLOBAL STYLES
+============================ */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: lightblue;
+  font-family: Arial, sans-serif;
+}
+
+.MainDiv {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  padding-top: 30px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: bold;
+}
+
+/* ============================
+   LOGIN / SIGNUP PAGE
+============================ */
+
+/* Outer box */
+.border {
+  width: 400px;
+  padding: 25px;
+  border-radius: 8px;
+  background-color: rgb(138, 200, 221);
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+/* Buttons container */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.signinButton,
+.signupButton {
+  padding: 10px 15px;
+  border-radius: 5px;
+  background-color: rgb(51, 51, 51);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.signinButton:hover,
+.signupButton:hover {
+  background-color: rgb(0, 0, 0);
+}
+
+/* Subheading */
+h4 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Centering form */
+.formClass {
+  display: flex;
+  justify-content: center;
+}
+
+/* Form styling */
+form {
+  width: 100%;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"] {
+  width: 45%;
+  padding: 3px;
+  border-radius: 4px;
+  border: 1px solid gray;
+  margin-top: 5px;
+}
+
+/* Submit button */
+.buttonSubmit {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.submitbuttonclass {
+  background-color: black;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+
+.submitbuttonclass:hover {
+  background-color: rgb(43, 43, 43);
+}
+
+/* Checkbox styling */
+input[type="checkbox"] {
+  margin-top: 10px;
+}
+
+/* ============================
+   POKÉMON PAGE
+============================ */
+
+.pokemonPage {
+  width: 100%;
+  min-height: 100vh;
+  background-color: white;
+  padding-bottom: 30px;
+}
+
+/* Heading */
+.headingClass{
+  display: flex;
+  justify-content: center;
+  background-color: black;
+  color: white;
+}
+
+/* Pokémon Grid */
+.mainClass {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 15px;
+  padding: 20px;
+}
+
+/* Pokémon Card */
+.Img1 {
+  background: rgb(180, 220, 255);
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid darkblue;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.Img1:hover {
+  transform: scale(1.06);
+  background: rgb(160, 210, 255);
+}
+
+.Img1 img {
+  width: 100px;
+  height: 100px;
+}
+
+/* Pokémon Types */
+.Img1 ol {
+  padding: 0;
+  margin: 5px 0 0 0;
+}
+
+/* ============================
+   DIALOG POPUP
+============================ */
+
+.dialogOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dialogBox {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 300px;
+  text-align: center;
+}
+
+.dialogBox img {
+  width: 150px;
+  height: 150px;
+}
+
+/* Close Button */
+.dialogBox button {
+  margin-top: 15px;
+  padding: 8px 15px;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.dialogBox button:hover {
+  background-color: rgb(40, 40, 40);
+}
